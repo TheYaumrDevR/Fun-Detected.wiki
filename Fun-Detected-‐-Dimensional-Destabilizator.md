@@ -1,0 +1,1 @@
+Dimensional Destabilisators are rare items. They unlock certain powerful item types and make them start dropping. They also unlock additional powerful item quant / rarity juice mechanics.
