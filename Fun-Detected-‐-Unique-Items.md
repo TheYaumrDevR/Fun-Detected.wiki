@@ -1,0 +1,21 @@
+The Stretcher
+Rotten Barbed Club
+
+* + 1 to 2 to weapon's physical damage range
+* 40% increased weapon physical damage
+* Strikes with this weapon havea 20-40% chance to poison
+* Poisons inflicted by strikes from this weapon deal 15-25% of the strike's physical damage as poison damage
+
+"This weapon got its name from the poison it inflicts which causes cramps in its victims, stretching them."
+
+Pumice Hail
+Pyromancer's Wand
+
+* + 1 to level of all fire spell skill memory carriers
+* + 21 to 40 fire damage to all spells
+* Deal 30-50% of fire damage from spells as extra physical damage
+* Projectiles shot by fire spells are tripled and shot out in a fan
+* Fire spell projectiles deal 50% less damage
+* Fire spell projectiles can stun
+
+"Deadly volcanic rock hails down on enemies when the pyromancer casts his spells with this wand."
