@@ -4,7 +4,7 @@
 
 * \+ 1 to 2 to weapon's physical damage range
 * 40% increased weapon physical damage
-* Strikes with this weapon havea 20-40% chance to poison
+* Strikes with this weapon have a 20-40% chance to poison
 * Poisons inflicted by strikes from this weapon deal 15-25% of the strike's physical damage as poison damage
 
 "This weapon got its name from the poison it inflicts which causes cramps in its victims, stretching them."
