@@ -16,7 +16,7 @@
 ### Pyromancer's Wand
 
 * \+ 1 to level of all fire spell skill memory carriers
-* \+ 21 to 40 fire damage to all spells
+* \+ 21 to 40 to fire damage of all spells
 * Deal 30-50% of fire damage from spells as extra physical damage
 * Projectiles shot by fire spells are tripled and shot out in a fan
 * Fire spell projectiles deal 50% less damage
