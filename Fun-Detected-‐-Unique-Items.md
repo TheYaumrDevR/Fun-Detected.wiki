@@ -1,4 +1,4 @@
-# The Stretcher
+## The Stretcher
 
 ## Rotten Barbed Club
 
@@ -11,7 +11,7 @@
 
 ***
 
-# Pumice Hail
+## Pumice Hail
 
 ## Pyromancer's Wand
 
