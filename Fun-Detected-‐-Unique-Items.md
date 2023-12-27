@@ -1,4 +1,5 @@
 The Stretcher
+
 Rotten Barbed Club
 
 * + 1 to 2 to weapon's physical damage range
@@ -9,6 +10,7 @@ Rotten Barbed Club
 "This weapon got its name from the poison it inflicts which causes cramps in its victims, stretching them."
 
 Pumice Hail
+
 Pyromancer's Wand
 
 * + 1 to level of all fire spell skill memory carriers
