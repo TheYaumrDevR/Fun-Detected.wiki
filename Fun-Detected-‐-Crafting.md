@@ -54,6 +54,18 @@ Crafting is split into four mastery tiers: C, B, A, S. Each higher tier can crea
 * Item Types: Fist Weapon
 * Adds a random tier 12 to tier 5 (+ to maximum mana) mod
 
+## B tier - Item fusers and affix tag type reroll currency, reroll prefixes, reroll suffixes currency
+
+Can roll affixes up to tier 2.
+
+## A tier - Item fusers and affix tag type reroll currency, reroll prefixes, reroll suffixes currency for influenced items
+
+Can roll affixes up to tier 2 on influenced items.
+
+## S tier - PoE crafting 
+
+Can roll anything
+
 Magifying Crafting Memory of Tag - Adds a tag type explicit to a white item and turns it blue
 Augmenting Crafting Memory of Tag - Adds a tag type second explicit to a blue item
 Reaugmenting Crafting Memory of Tag - Rerolls a tag type explicit into another tag type explicit on a blue item
