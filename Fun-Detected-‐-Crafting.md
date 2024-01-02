@@ -1,3 +1,11 @@
+## General Notes
+
+Crafting is split into four mastery tiers: C, B, A, S. Each higher tier can create more powerful items, but has higher cost and a higher mastery level.
+
+## C tier - Glyph Carving
+
+
+
 Magifying Crafting Memory of Tag - Adds a tag type explicit to a white item and turns it blue
 Augmenting Crafting Memory of Tag - Adds a tag type second explicit to a blue item
 Reaugmenting Crafting Memory of Tag - Rerolls a tag type explicit into another tag type explicit on a blue item
