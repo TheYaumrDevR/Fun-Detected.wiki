@@ -4,7 +4,13 @@ Crafting is split into four mastery tiers: C, B, A, S. Each higher tier can crea
 
 ## C tier - Glyph Carving
 
-
+* Each equippable item has 6 glyph slots.
+* A glyph can be carved into each slot. 
+* If an item already has affixes from drops or other crafting methods then only as many glyphs can be carved into the item as there are remaining affix slots.
+* Glyphs can be recarved by putting another glyph over them.
+* To carve a glyph you need the glyph and a Smith's Chisel in your inventory. Both will be consumed.
+* When carved a glyph will add a predefined affix based on the glyph type. The predefined affix rolls as a random tier.
+* Glyph Carving can only roll affixes up to tier 5.
 
 Magifying Crafting Memory of Tag - Adds a tag type explicit to a white item and turns it blue
 Augmenting Crafting Memory of Tag - Adds a tag type second explicit to a blue item
