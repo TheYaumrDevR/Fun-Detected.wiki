@@ -12,6 +12,43 @@ Crafting is split into four mastery tiers: C, B, A, S. Each higher tier can crea
 * When carved a glyph will add a predefined affix based on the glyph type. The predefined affix rolls as a random tier.
 * Glyph Carving can only roll affixes up to tier 5.
 
+### List of Glyphs
+
+### Glyph of Accurate Might
+
+* Item Types: One Handed Swords
+* Adds a random tier 8 to tier 5 (increased phys dam, + accuracy mod to a weapon) mod
+
+### Glyph of Might
+
+* Item Types: One Handed Swords
+* Adds a random tier 8 to tier 5 (increased phys dam) mod
+
+### Glyph of Sharpness
+
+* Item Types: One Handed Swords
+* Adds a random tier 9 to tier 5 (+ x to y phys dam) mod
+
+### Glyph of Flaming
+
+* Item Types: One Handed Swords
+* Adds a random tier 10 to tier 5 (+ x to y fire dam) mod
+
+### Glyph of Chilling
+
+* Item Types: One Handed Swords
+* Adds a random tier 10 to tier 5 (+ x to y cold dam) mod
+
+### Glyph of Sparking
+
+* Item Types: One Handed Swords
+* Adds a random tier 10 to tier 5 (+ x to y lightning dam) mod
+
+### Glyph of Elemental Might
+
+* Item Types: One Handed Swords
+* Adds a random tier 6 to tier 5 (increased ele dam with attack skills) mod
+
 Magifying Crafting Memory of Tag - Adds a tag type explicit to a white item and turns it blue
 Augmenting Crafting Memory of Tag - Adds a tag type second explicit to a blue item
 Reaugmenting Crafting Memory of Tag - Rerolls a tag type explicit into another tag type explicit on a blue item
