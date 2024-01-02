@@ -16,38 +16,43 @@ Crafting is split into four mastery tiers: C, B, A, S. Each higher tier can crea
 
 ### Glyph of Accurate Might
 
-* Item Types: One Handed Swords
+* Item Types: One Handed Swords, Fist Weapon
 * Adds a random tier 8 to tier 5 (increased phys dam, + accuracy mod to a weapon) mod
 
 ### Glyph of Might
 
-* Item Types: One Handed Swords
+* Item Types: One Handed Swords, Fist Weapon
 * Adds a random tier 8 to tier 5 (increased phys dam) mod
 
 ### Glyph of Sharpness
 
-* Item Types: One Handed Swords
+* Item Types: One Handed Swords, Fist Weapon
 * Adds a random tier 9 to tier 5 (+ x to y phys dam) mod
 
 ### Glyph of Flaming
 
-* Item Types: One Handed Swords
+* Item Types: One Handed Swords, Fist Weapon
 * Adds a random tier 10 to tier 5 (+ x to y fire dam) mod
 
 ### Glyph of Chilling
 
-* Item Types: One Handed Swords
+* Item Types: One Handed Swords, Fist Weapon
 * Adds a random tier 10 to tier 5 (+ x to y cold dam) mod
 
 ### Glyph of Sparking
 
-* Item Types: One Handed Swords
+* Item Types: One Handed Swords, Fist Weapon
 * Adds a random tier 10 to tier 5 (+ x to y lightning dam) mod
 
 ### Glyph of Elemental Might
 
-* Item Types: One Handed Swords
+* Item Types: One Handed Swords, Fist Weapon
 * Adds a random tier 6 to tier 5 (increased ele dam with attack skills) mod
+
+### Glyph of Mana
+
+* Item Types: Fist Weapon
+* Adds a random tier 12 to tier 5 (+ to maximum mana) mod
 
 Magifying Crafting Memory of Tag - Adds a tag type explicit to a white item and turns it blue
 Augmenting Crafting Memory of Tag - Adds a tag type second explicit to a blue item
