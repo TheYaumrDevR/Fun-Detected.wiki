@@ -56,11 +56,11 @@ Crafting is split into four mastery tiers: C, B, A, S. Each higher tier can crea
 
 ## B tier - Item fusers and affix tag type reroll currency, reroll prefixes, reroll suffixes currency
 
-Can roll affixes up to tier 2.
+Can roll affixes up to tier 3.
 
 ## A tier - Item fusers and affix tag type reroll currency, reroll prefixes, reroll suffixes currency for influenced items
 
-Can roll affixes up to tier 2 on influenced items.
+Can roll affixes up to tier 3 on influenced items.
 
 ## S tier - PoE crafting 
 
