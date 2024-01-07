@@ -3,11 +3,13 @@
 * Scouting Expeditions are the endgame activity after the campaign.
 * To start a Scouting Expedition the player needs an Expedition Route.
 * Expedition Routes drop randomly from enemies in various endgame activities.
-* An Expedition Route has a level, a type, implicit affixes, explicit affixes.
+* An Expedition Route has a level, a type, a hazard level (rarity), a danger potential, implicit affixes, explicit affixes.
+* The hazard levels are: normal (no explicits), hazardous (1 or 2 explicits), dangerous (3 to 6 explicits), lethal (7 to 8 explicits)
 * An Expedition Route can be consumed to open a portal to a randomly generated Expedition Area with enemies in it. The area level is based on the Expedition Route Level.
 * Expedition Areas also have a boss in it. They are completed when the boss is killed.
 * When the player exceeds the death limit of an Expedition Area all monsters despawn, but loot can still be picked up.
 * Expedition Routes can be rerolled at vendors by paying the Route and specific reroll currency. The vendor will then return the same Expedition Route Type with rerolled explicits.
+  * Lethal Routes cannot be rerolled and vendors.
 * All completed Expedition Areas are seen on the Expedition Map. Areas on the Expedition Map are connected to neighboring areas.
 * Expedition Route implicits determine what abilities Powerful(blue) and Mighty(yellow) monsters have.
-* Expedition Routes have a quality of up to 20%. 5% can be added to the quality with a Restoration Kit. A droppable consumable.
+* Expedition Routes have a Clarity (Quality) of up to 20%. 5% can be added to the Clarity (Quality) with a Restoration Kit. A droppable consumable.
