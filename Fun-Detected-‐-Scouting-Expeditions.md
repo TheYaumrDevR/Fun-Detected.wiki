@@ -6,6 +6,9 @@
 * An Expedition Route has a level, a type, a hazard level (rarity), a danger potential, implicit affixes, explicit affixes.
 * The hazard levels are: normal (no explicits), hazardous (1 or 2 explicits), dangerous (3 to 6 explicits), lethal (7 to 8 explicits).
 * The danger potentials are: low (white map), medium (yellow map), high (red map).
+  * Expedition Routes with high danger potential can generate all affixes.
+  * Expedition Routes with medium danger potential can only generate affixes which are classified as medium or low danger level.
+  * Expedition Routes with low danger potential can only generate affixes classified as low danger.
 * An Expedition Route can be consumed to open a portal to a randomly generated Expedition Area with enemies in it. The area level is based on the Expedition Route Level.
 * Expedition Areas also have a boss in it. They are completed when the boss is killed.
 * When the player exceeds the death limit of an Expedition Area all monsters despawn, but loot can still be picked up.
