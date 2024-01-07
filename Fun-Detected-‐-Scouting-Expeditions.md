@@ -9,6 +9,12 @@
   * Expedition Routes with high danger potential can generate all affixes.
   * Expedition Routes with medium danger potential can only generate affixes which are classified as medium or low danger level.
   * Expedition Routes with low danger potential can only generate affixes classified as low danger.
+* Naming scheme of Expedition Routes: <danger potential affixes> <hazard level> <route name>, examples
+  * Highly Lethal Swamp
+  * Medium Lethal Swamp
+  * Lowly Lethal Swamp
+  * Highly Dangerous Swamp
+  * etc.
 * An Expedition Route can be consumed to open a portal to a randomly generated Expedition Area with enemies in it. The area level is based on the Expedition Route Level.
 * Expedition Areas also have a boss in it. They are completed when the boss is killed.
 * When the player exceeds the death limit of an Expedition Area all monsters despawn, but loot can still be picked up.
