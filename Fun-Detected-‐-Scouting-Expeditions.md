@@ -19,7 +19,7 @@
 * Expedition Areas also have a boss in it. They are completed when the boss is killed.
 * When the player exceeds the death limit of an Expedition Area all monsters despawn, but loot can still be picked up.
 * Expedition Routes can be rerolled at vendors by paying the Route and specific reroll currency. The vendor will then return the same Expedition Route Type with rerolled explicits.
-  * Lethal Routes cannot be rerolled and vendors.
+  * Lethal Routes cannot be rerolled at vendors.
 * All completed Expedition Areas are seen on the Expedition Map. Areas on the Expedition Map are connected to neighboring areas.
 * Expedition Route implicits determine what abilities Powerful(blue) and Mighty(yellow) monsters have.
 * Expedition Routes have a Clarity (Quality) of up to 20%. 5% can be added to the Clarity (Quality) with a Restoration Kit. A droppable consumable.
