@@ -32,3 +32,7 @@
 * +75% to global critical damage multiplier
 * 50% icreased global critical strike chance
 * Hovering over the item crafted on will show the crafting outcome, when using crafting consumables
+
+"The goddess of wisdom enhanced her chosen hero's eyes, so that he could see and strike down his enemy with precision, no matter where the enemy was hiding."
+
+Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item.
