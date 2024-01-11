@@ -24,7 +24,7 @@
 
 "Deadly volcanic rock hails down on enemies when the pyromancer casts his spells with this wand."
 
-### Eyes of Wisdom
+### Sight of Wisdom
 **Int/Str Helm**
 
 * Your hits can't be evaded
@@ -33,6 +33,6 @@
 * 50% icreased global critical strike chance
 * Hovering over the item crafted on will show the crafting outcome, when using crafting consumables
 
-"The goddess of wisdom enhanced her chosen hero's eyes, so that he could see and strike down his enemy with precision, no matter where the enemy was hiding."
+"The goddess of wisdom asked the divine smith to create a mighty helm which she enhanced with her power. Giving it to her chosen champion, it enhanced the heroe's sight so that he could see and strike down his enemy with precision, no matter where the enemy was hiding."
 
 Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item.
