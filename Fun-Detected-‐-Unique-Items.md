@@ -24,6 +24,8 @@
 
 "Deadly volcanic rock hails down on enemies when the pyromancer casts his spells with this wand."
 
+***
+
 ### Sight of Wisdom
 **Int/Str Helm**
 
@@ -36,6 +38,8 @@
 "The goddess of wisdom asked the divine smith to create a mighty helm which she enhanced with her power. Giving it to her chosen champion, it enhanced the heroe's sight so that he could see his enemie's next moves and weaknesses"
 
 Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item.
+
+***
 
 ### Vessel of Hatred
 **Flask**
