@@ -45,3 +45,14 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 **Flask**
 
 * Has a random hatred modifier
+
+***
+
+### Divine Radiance
+**Str/Int Chest**
+
+* +80 to 89 to maximum Life
+* Regenerate 152.1 to 176 Life per second
+* -75% to -50% Fire Resistance
+* +1% fire damage over time multiplier per overcapped fire resistance
+* Nearby enemies are blinded
