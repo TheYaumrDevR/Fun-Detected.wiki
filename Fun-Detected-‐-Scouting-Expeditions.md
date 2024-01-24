@@ -23,3 +23,7 @@
 * All completed Expedition Areas are seen on the Expedition Map. Areas on the Expedition Map are connected to neighboring areas.
 * Expedition Route implicits determine what abilities Powerful(blue) and Mighty(yellow) monsters have.
 * Expedition Routes have a Clarity (Quality) of up to 20%. 5% can be added to the Clarity (Quality) with a Restoration Kit. A droppable consumable.
+
+* There is an Expedition Map Passive Skill Tree
+  * It modifies what the player can encounter in Expedition Areas and also modifies the encounters themselves
+  * There are jewel sockets in the tree. One of the jewels / jewel affixes activates Affliction
