@@ -60,15 +60,15 @@ Can roll affixes up to tier 3.
 
 * Weapon's Chain of Convergence
 
-Converges two magic or rare weapons, creating a new rare weapon. The new rare weapon has 3 to 6 affixes chosen at random from the original weapons. The created weapon is tagged as "converged" and cannot be converged further. Also creates a "faded" weapon as a byproduct. Faded weapons have no affixes, and cannot be crafted on. They can be sold to special vendors to generate random consumables. The converged weapon's basetype is chosen by the player from the original basetype. Can only converge the same weapon classes.
+Converges two magic or rare weapons, creating a new rare weapon. The new rare weapon has 3 to 6 affixes chosen at random from the original weapons. Tier 1 and 2 affixes are lowered to tier 3. The created weapon is tagged as "converged" and cannot be converged further. Also creates a "faded" weapon as a byproduct. Faded weapons have no affixes, and cannot be crafted on. They can be sold to special vendors to generate random consumables. The converged weapon's basetype is chosen by the player from the original basetype. Can only converge the same weapon classes.
 
 * Armour's Chaing of Convergence
 
-Converges two magic or rare armours, creating a new rare armour. The new rare armour has 3 to 6 affixes chosen at random from the original armours. The created armour is tagged as "converged" and cannot be converged further. Also creates a "faded" armour as a byproduct. Faded armours have no affixes, and cannot be crafted on. They can be sold to special vendors to generate random consumables. The converged armour's basetype is chosen by the player from the original basetype. Can only converge the same armour classes.
+Converges two magic or rare armours, creating a new rare armour. The new rare armour has 3 to 6 affixes chosen at random from the original armours. Tier 1 and 2 affixes are lowered to tier 3. The created armour is tagged as "converged" and cannot be converged further. Also creates a "faded" armour as a byproduct. Faded armours have no affixes, and cannot be crafted on. They can be sold to special vendors to generate random consumables. The converged armour's basetype is chosen by the player from the original basetype. Can only converge the same armour classes.
 
 * Jewelry's Chain of Convergence 
 
-Converges two magic or rare jewelries, creating a new rare jewelry. The new rare jewelry has 3 to 6 affixes chosen at random from the original jewelries. The created jewelry is tagged as "converged" and cannot be converged further. Also creates a "faded" jewelry as a byproduct. Faded jewelries have no affixes, and cannot be crafted on. They can be sold to special vendors to generate random consumables. The converged jewelry's basetype is chosen by the player from the original basetype. Can only converge the same jewelry classes.
+Converges two magic or rare jewelries, creating a new rare jewelry. The new rare jewelry has 3 to 6 affixes chosen at random from the original jewelries. Tier 1 and 2 affixes are lowered to tier 3. The created jewelry is tagged as "converged" and cannot be converged further. Also creates a "faded" jewelry as a byproduct. Faded jewelries have no affixes, and cannot be crafted on. They can be sold to special vendors to generate random consumables. The converged jewelry's basetype is chosen by the player from the original basetype. Can only converge the same jewelry classes.
 
 ## A tier - Item fusers and affix tag type reroll currency, reroll prefixes, reroll suffixes currency for influenced items
 
