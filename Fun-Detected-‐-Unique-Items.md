@@ -44,7 +44,7 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 ### Vessel of Hatred
 **Sapphire Flask**
 
-* Has a random hatred modifier
+* Applies a random Hatred modifier during Flask effect
 
 ***
 
