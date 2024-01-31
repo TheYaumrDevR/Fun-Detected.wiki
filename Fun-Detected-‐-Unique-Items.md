@@ -59,7 +59,7 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 
 ***
 
-### Stack Stick
+### Stat Stick
 **Bronze Staff**
 
 * +(16–22) to (35–40) Physical Damage
