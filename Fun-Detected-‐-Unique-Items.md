@@ -56,3 +56,16 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * -75% to -50% Fire Resistance
 * +1% fire damage over time multiplier per overcapped fire resistance
 * Nearby enemies are blinded
+
+***
+
+### Stack Stick
+**Bronze Staff**
+
+* +(16–22) to (35–40) Physical Damage
+* +1 to Level of Socketed Melee Gems
+* (35–44)% increased Physical Damage
+  +(73–97) to Accuracy Rating
+* +(23–27) to Strength
+* (17–19)% increased Attack Speed
+* (10–11)% reduced Enemy Stun Threshold
