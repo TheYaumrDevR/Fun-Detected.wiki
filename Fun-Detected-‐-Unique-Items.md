@@ -69,3 +69,14 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * +(23–27) to Strength
 * (17–19)% increased Attack Speed
 * (10–11)% reduced Enemy Stun Threshold
+
+***
+
+### Reactive Armor
+**Str Armor**
+
+* +(90–99) to maximum Life
+* +(1–500) to Armour
+* (1–110)% increased Armour
+* Deals (11–24) Fire Damage per 200 global Armour Rating to Attackers on Melee hits
+* (23–25)% reduced Stun and Block Recovery
