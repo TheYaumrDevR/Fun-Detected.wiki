@@ -70,7 +70,7 @@ Converges two magic or rare armours, creating a new rare armour. The new rare ar
 
 Converges two magic or rare jewelries, creating a new rare jewelry. The new rare jewelry has 3 to 6 affixes chosen at random from the original jewelries. Tier 1 and 2 affixes are lowered to tier 3. The created jewelry is tagged as "converged" and cannot be converged further. Also creates a "faded" jewelry as a byproduct. Faded jewelries have no affixes, and cannot be crafted on. They can be sold to special vendors to generate random consumables. The converged jewelry's basetype is chosen by the player from the original basetype. Can only converge the same jewelry classes.
 
-## A tier - Item fusers and affix tag type reroll currency, reroll prefixes, reroll suffixes currency for influenced items
+## A tier - Item fusers and affix tag type reroll currency, reroll prefixes, reroll suffixes currency for touched (influenced) items
 
 Can roll affixes up to tier 3 on influenced items.
 
