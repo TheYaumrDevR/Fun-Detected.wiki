@@ -8,3 +8,4 @@ Following affixes can be found on mighty (yellow) monsters
 * Extra Life: Enemies have twice the life
 * Fast: Enemies are 20% faster
 * Bombs: (Fire, Ice, Lightning, Magic, Poison, Physical) Enemies spawn bombs which detonate on impact and deal their damage type of damage.
+* Magic Orbs: (Fire, Ice, Lightning, Magic) Enemies spawn orbs which chase the player and stop when they reach them. Once stopped they emit a damage nova of their damage type every few seconds. They do not despawn.
