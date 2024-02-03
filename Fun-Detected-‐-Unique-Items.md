@@ -85,7 +85,7 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 
 ### Juggernaut's Run
 **Str Boots**
-* +5% to movement speed per 50 Strength
+* +5% to movement speed per 50 Strength.
 * Grants level (15-20) Shield Charge. Granted Shield Charge is supported by inserted ability modification chips.
 * Granted Shield Charge gains 1 level per 150 Strength.
-* 
+* Movement Speed cannot be lowered below base value.
