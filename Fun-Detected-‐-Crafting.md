@@ -76,6 +76,8 @@ Can roll affixes up to tier 3 on influenced items.
 
 ## S tier - Weight Modification Crafting
 
+Can roll everything
+
 Legendary Enchanting Focus: You can add Enchanting Essences into its slots. Has 6 essence slots. When all slots are filled, apply it to an item to enchant it with 6 random modifiers. The modifiers of the item will each correspond to a different slot.
 
 Fire Essence: Put into an Enchanting Focus slot. Increases the weighting of fire modifiers to be applied for the corresponding affix slot upon enchanting by 10.
