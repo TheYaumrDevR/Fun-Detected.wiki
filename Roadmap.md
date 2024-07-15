@@ -1,6 +1,6 @@
 1. Complete floating damage text (cleanup instantiated damage text, fix damage hitbox) - DONE
 2. Add clothes for player character animations - DONE
-3. Add "MISS" to floating damage font
+3. Add "MISS" to floating damage font - DONE
 4. Get rid of underscore warning <- Need to add underscore char to floating damage text font
 5. Add death animation and hit animation to enemy
 6. Add hit sound effect
