@@ -33,7 +33,7 @@
 * Your critical strike chance is lucky
 * +75% to global critical damage multiplier
 * 50% icreased global critical strike chance
-* Hovering over the item crafted on will show the crafting outcome, when using crafting consumables
+* Hovering over the item crafted on will show the crafting outcome, when using crafting consumables. This effect can only be used [1-3] times per item.
 
 "The goddess of wisdom asked the divine smith to create a mighty helm which she enhanced with her power. Giving it to her chosen champion, it enhanced the heroe's sight so that he could see his enemie's next moves and weaknesses"
 
