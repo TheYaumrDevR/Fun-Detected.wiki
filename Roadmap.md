@@ -4,7 +4,7 @@
 4. Get rid of underscore warning <- Need to add underscore char to floating damage text font
 5. Add death animation - DONE
 6. Make enemies hit back
-7. Add hit animation to enemy
+7. Add hit animation to enemy - DONE
 8. Add hit sound effect
 9. Create character cosmetic equipment (additional shoes, pants, etc.)
 10. Make enemies drop cosmetic equipment and make player pick it up into the inventory. Add inventory management GUI. Make the drops equipable.
