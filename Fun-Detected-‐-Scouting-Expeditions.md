@@ -5,6 +5,8 @@
 * Expedition Routes drop randomly from enemies in various endgame activities.
 * An Expedition Route has a level, a type, a hazard level (rarity), a danger potential, implicit affixes, explicit affixes.
 * The hazard levels are: normal (no explicits), hazardous (1 or 2 explicits), dangerous (3 to 6 explicits), lethal (7 to 8 explicits).
+  * A consumable can be used to reroll hazard levels and explicit slots amounts, except for lethal routes
+  * The player can use an expedition planning device to set modifiers into the expedition route. More dangerous modifiers increase the amount and quality of items found.
 * The danger potentials are: low (white map), medium (yellow map), high (red map).
   * Expedition Routes with high danger potential can generate all affixes.
   * Expedition Routes with medium danger potential can only generate affixes which are classified as medium or low danger level.
