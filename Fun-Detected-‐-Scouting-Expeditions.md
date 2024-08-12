@@ -7,6 +7,7 @@
 * The hazard levels are: normal (no explicits), hazardous (1 or 2 explicits), dangerous (3 to 6 explicits), lethal (7 to 8 explicits).
   * A consumable can be used to reroll hazard levels and explicit slots amounts, except for lethal routes
   * The player can use an expedition planning device to set modifiers into the expedition route. More dangerous modifiers increase the amount and quality of items found.
+  * Routes have a potential to become lethal when using the corrupting consumable on them. Once the corrupting consumable is used, they can no longer reroll their hazard levels and modifier amounts.
 * The danger potentials are: low (white map), medium (yellow map), high (red map).
   * Expedition Routes with high danger potential can generate all affixes.
   * Expedition Routes with medium danger potential can only generate affixes which are classified as medium or low danger level.
@@ -20,8 +21,6 @@
 * An Expedition Route can be consumed to open a portal to a randomly generated Expedition Area with enemies in it. The area level is based on the Expedition Route Level.
 * Expedition Areas also have a boss in it. They are completed when the boss is killed.
 * When the player exceeds the death limit of an Expedition Area all monsters despawn, but loot can still be picked up.
-* Expedition Routes can be rerolled at vendors by paying the Route and specific reroll currency. The vendor will then return the same Expedition Route Type with rerolled explicits.
-  * Lethal Routes cannot be rerolled at vendors.
 * All completed Expedition Areas are seen on the Expedition Map. Areas on the Expedition Map are connected to neighboring areas.
 * Expedition Route implicits determine what abilities Powerful(blue) and Mighty(yellow) monsters have.
 * Expedition Routes have a Clarity (Quality) of up to 20%. 5% can be added to the Clarity (Quality) with a Restoration Kit. A droppable consumable.
