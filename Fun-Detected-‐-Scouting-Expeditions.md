@@ -28,3 +28,7 @@
 * There is an Expedition Map Passive Skill Tree
   * It modifies what the player can encounter in Expedition Areas and also modifies the encounters themselves
   * There are jewel sockets in the tree. One of the jewels / jewel affixes activates Affliction
+
+# Scouting Locations
+
+Scouting Locations are items which add extra content to a Scouting Expedition by revealing their location.
