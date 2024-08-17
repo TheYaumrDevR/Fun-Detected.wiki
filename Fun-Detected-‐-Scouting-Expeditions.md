@@ -31,4 +31,4 @@
 
 # Scouting Locations
 
-Scouting Locations are items which add extra content to a Scouting Expedition by revealing their location.
+Scouting Locations are items which add extra content to a Scouting Expedition by revealing their location. E.g. "Shrine Scouting Location" adds 4 Shrines to the Scouting Route.
