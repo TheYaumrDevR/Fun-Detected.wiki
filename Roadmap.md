@@ -2,13 +2,18 @@
 2. Add clothes for player character animations - DONE
 3. Add "MISS" to floating damage font - DONE
 4. Get rid of underscore warning <- Need to add underscore char to floating damage text font
-5. Add death animation - DONE
-6. Make enemies hit back
+5. Add death animation for enemy - DONE
+6. Make enemies hit back and show player damage
 7. Add hit animation to enemy - DONE
 8. Add hit sound effect
-9. Create character cosmetic equipment (additional shoes, pants, etc.)
-10. Make enemies drop cosmetic equipment and make player pick it up into the inventory. Add inventory management GUI. Make the drops equipable.
-11. Add belly button and pisda to all animation frames
-12. Redraw right foot of walking animation
-13. Implement equipment rendering system and render equipped items.
-14. Redraw nose of character
+9. Add player damage blinking animation
+10. Make player die. Player can no longer attack when dead.
+11. Add music for first map
+12. Add character creation music
+13. Redo character creation to only have wizard (the girl) selectable. Character creation renders the girl sprite standing and when you select her she executes a walk animation. Add also class desription text.
+14. Create character cosmetic equipment (additional shoes, pants, etc.)
+15. Make enemies drop cosmetic equipment and make player pick it up into the inventory. Add inventory management GUI. Make the drops equipable.
+16. Add belly button and pisda to all animation frames
+17. Redraw right foot of walking animation
+18. Implement equipment rendering system and render equipped items.
+19. Redraw nose of character
