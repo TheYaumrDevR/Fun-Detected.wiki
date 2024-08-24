@@ -18,3 +18,7 @@
 18. Redraw right foot of walking animation
 19. Implement equipment rendering system and render equipped items.
 20. Redraw nose of character
+
+Other TODOs:
+
+When creating an enemy load its time to hit for strike attacks from master data.
