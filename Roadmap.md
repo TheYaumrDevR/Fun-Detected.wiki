@@ -3,7 +3,7 @@
 3. Add "MISS" to floating damage font - DONE
 4. Get rid of underscore warning <- Need to add underscore char to floating damage text font
 5. Add death animation for enemy - DONE
-6. Make enemies hit back and show player damage
+6. Make enemies hit back and show player damage - DONE
 7. Add hit animation to enemy - DONE
 8. Add hit sound effect
 9. Add player damage blinking animation
