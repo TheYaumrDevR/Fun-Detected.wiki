@@ -11,7 +11,7 @@
 11. Add music for first map
 12. Add character creation music
 13. Redo character creation to only have wizard (the girl) selectable. Character creation renders the girl sprite standing and when you select her she executes a walk animation. Add also class desription text.
-14. Refactor code packages
+14. Refactor code packages - DONE
 15. Create character cosmetic equipment (additional shoes, pants, etc.)
 16. Make enemies drop cosmetic equipment and make player pick it up into the inventory. Add inventory management GUI. Make the drops equipable.
 17. Add belly button and pisda to all animation frames
