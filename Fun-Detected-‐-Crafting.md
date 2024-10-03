@@ -84,31 +84,16 @@ Fire Essence: Put into an Enchanting Focus slot. Increases the weighting of fire
 
 Protection Essence: Put into an Enchanting Focus slot. Increases the weighting of defense modifiers to be applied for the corresponding affix slot upon enchanting by 10.
 
-## S tier - PoE crafting: deprecated
-
-Can roll anything
-
-Magifying Crafting Memory of Tag - Adds a tag type explicit to a white item and turns it blue
-Augmenting Crafting Memory of Tag - Adds a tag type second explicit to a blue item
-Reaugmenting Crafting Memory of Tag - Rerolls a tag type explicit into another tag type explicit on a blue item
-Regaling Crafting Memory of Tag - Adds a 3rd explicit of tag type to a blue item with 2 explicits and turns it yellow
-Exalting Crafting Memory of Tag - Adds an explicit of tag type to a yellow item
-Reexalting Crafting Memory of Tag - Replaces an explicit of type tag with another one of type tag on an item with at least 3 explicits
-more to come...
-
-Crafting Memory Tiers:
-
-* No tier: can slam any tier
-* Masterful: Slams tier 3
-* Exceptional: Slams tier 2
-* Legendary: Slams tier 1
-* Mystical: tbd
-* Divine: tbd
-* Universal: tbd
-* Creator's: tbd
-
-Crafting Skill Tree:
+## Crafting Skill Tree
 
 The game will have a skill tree with nodes such as "Memories of type tag have an x% increased chance to create higher tier explicits", "Crafts of tag type x have a x% increased chance to be converted to tag type y instead. If the conversion fails the craft will have no effect.", "Crafts of tag type x are increased by y% in power.", "Item type x has an increased weighting for + Life modifiers when crafting life type tags.", "Can craft hidden explicits y on item type x.", "Crafting currency x now works on influenced items of item type y.". 
 
 Gaining crafting passives is done by applying certain type of crafting currency. E.g. you need to use "Magifying Crafting Memory" once to gain a passive point.
+
+## Neural Links
+
+Neural Links can be put on armor and weapons and also removed. They have 1 to 6 slots. With 0 to 6 slots linked. Each slot has one of four colors: Red, Blue, Green, White. Neural Links are random drops and cannot be changed, except with the Corrupting Consumable. The Corrupting Consumable can turn 0 to 6 slots white, randomly change colors or randomly change links. After that the Neural Link becomes corrupted and can no longer be changed. 
+
+Players can socket War Memories (Skill Gems) or War Memory Mutators (Support Gems) into them.
+
+Weapons and Armor have a stat called "number of usable off color Neural Link sockets". It goes from 0 to 6. Each weapon and armor basetype has "primary neural link color(s)". E.g. "red", "green", "blue", "red/green", etc. Only Neural Links with those primary colors can be put onto the Weapon or Armor. Every other color is considered an "off color". They can only be put onto the item, if the item has at least the same "amount of usable off color" stat. The amount of usable off colors for an item can be increased with a consumable.
