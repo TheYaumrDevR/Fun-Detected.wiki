@@ -5,7 +5,7 @@
 5. Add death animation for enemy - DONE
 6. Make enemies hit back and show player damage - DONE
 7. Add hit animation to enemy - DONE
-8. Add hit sound effect
+8. Add hit sound effect - DONE
 9. Add player damage blinking animation
 10. Make player die. Player can no longer attack when dead.
 11. Add music for first map
