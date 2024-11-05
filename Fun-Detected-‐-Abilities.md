@@ -18,7 +18,7 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 
 * Cost: 25% focus
 * Cast Time: Instant
-* Coolown: 1.2 sec
+* Cooldown: 1.2 sec
 * Required Weapons: None
 
 * Activates / Deactivates a permanent buff on use
@@ -32,7 +32,7 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 
 * Cost: 25% focus
 * Cast Time: Instant
-* Coolown: 1.2 sec
+* Cooldown: 1.2 sec
 * Required Weapons: None
 
 * Activates / Deactivates a permanent buff on use
@@ -46,11 +46,53 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 
 * Cost: 25% focus
 * Cast Time: Instant
-* Coolown: 1.2 sec
+* Cooldown: 1.2 sec
 * Required Weapons: None
 
 * Activates / Deactivates a permanent buff on use
 * Gain 15% (+0.3% per level) more ice damage for spells while the buff is active
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
+
+# Lightning Imbuement
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Cooldown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain +2 (16) to 37 (248) additional lightning damage with attacks
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
+
+# Fire Imbuement
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Cooldown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain +2 (16) to 37 (248) additional lightning damage with attacks
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
+
+# Ice Imbuement
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Cooldown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain +2 (16) to 37 (248) additional lightning damage with attacks
 * Allies within range gain the same buff
 * The buff reserves focus
 
