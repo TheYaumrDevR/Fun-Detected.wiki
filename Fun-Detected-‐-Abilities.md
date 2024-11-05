@@ -1,4 +1,4 @@
-# Giga Strike
+# Giga Strike (Red)
 
 * Cost: 7-12 Mana
 * Attack Speed: 85% of base
@@ -13,3 +13,45 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 
 * 25% Reduced enemy stun threshold
 * 18-41% chance to deal double damage
+
+# Lightning Amplification
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Coolown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain 15% (+0.3% per level) more lightning damage for spells while the buff is active
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
+
+# Fire Amplification
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Coolown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain 15% (+0.3% per level) more fire damage for spells while the buff is active
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
+
+# Ice Amplification
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Coolown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain 15% (+0.3% per level) more ice damage for spells while the buff is active
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
