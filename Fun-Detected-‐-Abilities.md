@@ -78,7 +78,7 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 * Required Weapons: None
 
 * Activates / Deactivates a permanent buff on use
-* Gain +2 (16) to 37 (248) additional lightning damage with attacks
+* Gain +2 (16) to 37 (248) additional fire damage with attacks
 * Allies within range gain the same buff
 * The buff reserves focus
 
@@ -92,7 +92,7 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 * Required Weapons: None
 
 * Activates / Deactivates a permanent buff on use
-* Gain +2 (16) to 37 (248) additional lightning damage with attacks
+* Gain +2 (16) to 37 (248) additional ice damage with attacks
 * Allies within range gain the same buff
 * The buff reserves focus
 
