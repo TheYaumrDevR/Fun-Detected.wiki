@@ -20,3 +20,19 @@
 * Quality: Modified attacks deal 0.5% (+0.5% per quality) increased damage when causing life or mana leech. 
 
 Remarks: This is a rare (tier 2) drop only item.
+
+# Life Powered (Red)
+
+* Modifies attack skills that hit
+* Modified attack skills drain 2% (to 5% on level 20) of maximum HP to deal 5% (+0.5% per level) increased damage
+* Prevents Life Leech from Ability Modifiers
+
+* Quality: Modified attacks deal 0.5% (+0.5% per quality) increased damage per 50 life drained.
+
+# Multihit (Red)
+
+* Modifies melee attack skills
+* Modified melee attack skills hit 2 additional enemies when they are in the hit area of the attack
+* Modified melee attack skills deal (20-10)% less Attack Damage
+
+* Quality: Modified melee attack skills deal (0.5 - 10)% increased Melee Damage
