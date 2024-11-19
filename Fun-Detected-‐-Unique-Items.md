@@ -94,7 +94,7 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 ***
 
 ### The Final Form
-**Medium Armor***
+**Medium Armor**
 * +20% to moevement speed increase
 * +20% to cast speed increase
 * +20% to attack speed increase
