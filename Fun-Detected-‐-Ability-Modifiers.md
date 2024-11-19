@@ -26,7 +26,7 @@ Remarks: This is a rare (tier 2) drop only item.
 * Modifies skills that cost mana
 * Modified skills cost life instead of mana
 * Gain the "Blood Fueled" buff when spending a minimum [] amount of life
-* Gain +1% per gem level increased damage while having the "Blood Fueled" buff
+* Modified skills gain +1% per gem level increased damage while having the "Blood Fueled" buff
 * Blood fueled lasts 4 seconds
 
 * Quality: Blood fueled lasts +0.1 seconds per quality longer. 
