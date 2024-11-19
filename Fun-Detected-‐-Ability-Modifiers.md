@@ -21,13 +21,15 @@
 
 Remarks: This is a rare (tier 2) drop only item.
 
-# Life Powered (Red)
+# Blood Fueled (Red)
 
-* Modifies attack skills that hit
-* Modified attack skills drain 2% (to 5% on level 20) of maximum HP to deal 5% (+0.5% per level) increased damage
-* Prevents Life Leech from Ability Modifiers
+* Modifies skills that cost mana
+* Modified skills cost life instead of mana
+* Gain the "Blood Fueled" buff when spending a minimum [] amount of life
+* Gain +1% per gem level increased damage while having the "Blood Fueled" buff
+* Blood fueled lasts 4 seconds
 
-* Quality: Modified attacks deal 0.5% (+0.5% per quality) increased damage per 50 life drained.
+* Quality: Blood fueled lasts +0.1 seconds per quality longer. 
 
 # Multihit (Red)
 
