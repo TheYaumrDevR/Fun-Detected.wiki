@@ -90,3 +90,14 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * Granted Shield Charge gains 1 level per (150-300) Strength.
 * Movement Speed cannot be lowered below base value.
 * +(121–150) to Armour
+
+***
+
+### The Final Form
+**Medium Armor***
+* +20% to moevement speed increase
+* +20% to cast speed increase
+* +20% to attack speed increase
+* +20% to damage increase for attacks
+* +20% to damage increase for spells
+* +100% increase to mana cost of skills
