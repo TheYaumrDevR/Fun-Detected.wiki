@@ -1,0 +1,26 @@
+## Amulets
+
+* Iron Amulet (Inc. global armour)
+* Neodymium Amulet (Inc. quantity of items found)
+* Gold Amulet (Inc. chance to find rarer items)
+* Bone Amulet (Inc. undead minion damage)
+* Ruby Amulet (Fire Res)
+* Sapphire Amulet (Ice Res)
+* Emerald Amulet (Lightning Res)
+
+## Rings
+
+* Diamond Band (Inc. physical damage)
+* Gold Ring (Inc. chance to find rarer items)
+* Neodymium Ring (Inc. quantity of items found)
+
+## Belts
+
+* Weapons Belt (Reduced strength requirement of weapons)
+* Plated Belt (Inc. global armour)
+* Royal Belt (Inc. chance to find rarer items)
+* Light Belt (Inc. Evasion Rating)
+* Neodymium Belt (Inc. quantity of items found)
+* Bone Belt (Inc. undead minion damage)
+* War Belt (Inc. Physical Damage)
+* Flask Belt (+5% to quality of flasks)
