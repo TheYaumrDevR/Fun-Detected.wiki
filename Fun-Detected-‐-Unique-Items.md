@@ -26,6 +26,21 @@
 
 ***
 
+### Diamond Knuckle
+
+**Unique Diamond Band**
+
+* + (17-24) to (36-41) to global physical damage range for melee attacks
+* + (170-179%) to global physical damage increase
+* Melee Attacks cause bleeding on hit
+* + (31-35)% to global bleeding damage increase
+* + (23-25)% to global attack speed increase
+* Affixes of this item only apply, if no weapon is equipped
+
+"This ring delivers diamond hardened punches to enemies faces."
+
+***
+
 ### Sight of Wisdom
 **Int/Str Helm**
 
