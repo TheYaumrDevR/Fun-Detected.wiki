@@ -37,7 +37,7 @@
 * \+ (23-25)% to global attack speed increase
 * Affixes of this item only apply, if no weapon is equipped
 
-"This ring delivers diamond hardened punches to enemie's faces."
+"This ring delivers diamond hardened punches to enemies' faces."
 
 ***
 
