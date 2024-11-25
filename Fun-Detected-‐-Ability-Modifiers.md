@@ -42,7 +42,7 @@ Remarks: This is a rare (tier 2) drop only item.
 # Spell Blade (Red)
 
 * Modifies spells
-* Modified spells turn into strikes which can only be used with swords
+* Modified spells turn into strikes which can only be used with swords, daggers or spell daggers
 * Modified spells scale with melee physical damage
 * Modified spells can be modified by modifiers which modify strikes
 
