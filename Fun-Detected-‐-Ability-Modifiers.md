@@ -46,7 +46,8 @@ Remarks: This is a rare (tier 2) drop only item.
 * Modified spells scale with melee physical damage
 * Modified spells can be modified by modifiers which modify strikes
 
-* Quality: Modified melee attack skills deal (0.5 - 10)% increased Melee Damage
+
+* Quality: Modified spell skills deal (0.5 - 10)% increased Melee Damage
 
 # Lightning Amplification (Green)
 
