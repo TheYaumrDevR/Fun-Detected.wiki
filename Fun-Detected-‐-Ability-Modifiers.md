@@ -39,6 +39,15 @@ Remarks: This is a rare (tier 2) drop only item.
 
 * Quality: Modified melee attack skills deal (0.5 - 10)% increased Melee Damage
 
+# Spell Blade (Red)
+
+* Modifies spells
+* Modified spells turn into strikes which can only be used with swords
+* Modified spells scale with melee physical damage
+* Modified spells can be modified by modifiers which modify strikes
+
+* Quality: Modified melee attack skills deal (0.5 - 10)% increased Melee Damage
+
 # Lightning Amplification (Green)
 
 * Cost: 25% focus
