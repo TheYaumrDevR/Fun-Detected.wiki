@@ -19,3 +19,9 @@ Specializes in dealing damage with physical melee skills. Specializes in warcry 
 ### Weeb
 
 Specializes in scaling damage, crit chance and attack speed of strike skills with two handed swords. Specializes in crippling / maiming enemies with two handed swords. Specializes in blocking projectiles with two handed swords. Specializes in Aura skills which boost melee damage or physical defenses.
+
+## Battlemage
+
+### Mystic Knight
+
+Specializes in scaling elemental damage from melee skills. Specializes in scaling Magic Resistances.
