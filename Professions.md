@@ -24,4 +24,4 @@ Specializes in scaling damage, crit chance and attack speed of strike skills wit
 
 ### Mystic Knight
 
-Specializes in scaling elemental damage from melee skills. Specializes in scaling Magic Resistances.
+Specializes in scaling elemental damage from melee skills. Specializes in scaling Magic Resistances. Specializes in scaling imbuement skills.
