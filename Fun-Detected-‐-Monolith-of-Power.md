@@ -33,3 +33,11 @@ Grants 1000 passive skill points.
 ### Gigantic Inscribed Monolith Tablet
 
 Grants 1250 passive skill points.
+
+## Affixes
+
+Affixes grant effects such as "increased effect of attribute skill points", etc.
+
+## Uniques
+
+Inscribed Monolith Tablets also have handcrafted uniques.
