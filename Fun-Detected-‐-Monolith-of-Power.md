@@ -1,0 +1,30 @@
+The Monolith of Power is a stone where Inscribed Monolith Tablets can be placed into.
+Once an Inscribed Monolith Tablet is placed into it, it strengthens the player with the tablet's buffs.
+
+This grants the player a passive skill graph which is coded into the Inscribed Monolith Tablet.
+
+# Inscribed Monolith Tablet - Basetypes
+
+## Tiny Inscribed Monolith Tablet
+
+Grants 100 passive skill points.
+
+## Small Inscribed Monolith Tablet
+
+Grants 250 passive skill points.
+
+## Medium Inscribed Monolith Tablet
+
+Grants 500 passive skill points.
+
+## Big Inscribed Monolith Tablet
+
+Grants 750 passive skill points.
+
+## Massive Inscribed Monolith Tablet
+
+Grants 1000 passive skill points.
+
+## Gigantic Inscribed Monolith Tablet
+
+Grants 1250 passive skill points.
