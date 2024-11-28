@@ -42,3 +42,7 @@ Affixes grant effects such as "increased effect of attribute skill points", etc.
 
 Inscribed Monolith Tablets also have handcrafted uniques.
 Each class receives a unique tablet at the start of the game specific for that class.
+
+## Enchantments
+
+Tablets can drop with enchantments, such as "Increased chance of rolling strength attribute passive skills.", etc. which take into effect when the tablet's passive skills are generated.
