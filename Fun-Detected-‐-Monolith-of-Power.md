@@ -41,3 +41,4 @@ Affixes grant effects such as "increased effect of attribute skill points", etc.
 ## Uniques
 
 Inscribed Monolith Tablets also have handcrafted uniques.
+Each class receives a unique tablet at the start of the game specific for that class.
