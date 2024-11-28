@@ -3,28 +3,33 @@ Once an Inscribed Monolith Tablet is placed into it, it strengthens the player w
 
 This grants the player a passive skill graph which is coded into the Inscribed Monolith Tablet.
 
-# Inscribed Monolith Tablet - Basetypes
+# Inscribed Monolith Tablet 
 
-## Tiny Inscribed Monolith Tablet
+## Basetypes
+
+The passive skill points on the tablet are decided at random (their location and type).
+The pool of skill point types is fixed and has a determined roll chance based on their power. E.g. attribute skill points are more likely to roll than notables.
+
+### Tiny Inscribed Monolith Tablet
 
 Grants 100 passive skill points.
 
-## Small Inscribed Monolith Tablet
+### Small Inscribed Monolith Tablet
 
 Grants 250 passive skill points.
 
-## Medium Inscribed Monolith Tablet
+### Medium Inscribed Monolith Tablet
 
 Grants 500 passive skill points.
 
-## Big Inscribed Monolith Tablet
+### Big Inscribed Monolith Tablet
 
 Grants 750 passive skill points.
 
-## Massive Inscribed Monolith Tablet
+### Massive Inscribed Monolith Tablet
 
 Grants 1000 passive skill points.
 
-## Gigantic Inscribed Monolith Tablet
+### Gigantic Inscribed Monolith Tablet
 
 Grants 1250 passive skill points.
