@@ -2,9 +2,10 @@ Professions are specialized classes on top of the base classes.
 
 Professions are gained by completing a specific trial based on the base class.
 
-* Trial of Wind: Zoomer, Duelist, Cuck
-* Trial of the Earth: Jock, Battlemage, Duelist
-* Trial of the Sun: Wizard, Cuck, Battlemage
+* Trial of Wind (Traps, Jump challenge): Zoomer, Cuck
+* Trial of the Meteor (Greater Rift): Duelist
+* Trial of the Earth (Gauntlet): Jock, Battlemage
+* Trial of the Sun (Puzzle Rooms): Wizard, Cuck, Battlemage
 
 The hybrid classes can choose between two.
 
