@@ -20,6 +20,10 @@ Specializes in dealing damage with physical melee skills. Specializes in warcry 
 
 Specializes in scaling damage, crit chance and attack speed of strike skills with two handed swords. Specializes in crippling / maiming enemies with two handed swords. Specializes in blocking projectiles with two handed swords. Specializes in Aura skills which boost melee damage or physical defenses.
 
+### Martial Artist
+
+Specializes in scaling unarmed damage, crit chance, accuracy, attack speed. Specializes in scaling damage, crit chance, accuracy, attack speed with war staves. Specializes in thorns / reflect damage against physical melee hits.
+
 ## Battlemage
 
 ### Mystic Knight
