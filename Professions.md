@@ -4,8 +4,9 @@ Professions are gained by completing a specific trial based on the base class.
 
 * Trial of Wind (Traps, Jump challenge): Zoomer, Cuck
 * Trial of the Meteor (Greater Rift): Duelist
-* Trial of the Earth (Gauntlet): Jock, Battlemage
-* Trial of the Sun (Puzzle Rooms): Wizard, Cuck, Battlemage
+* Trial of the Earth (Gauntlet): Jock
+* Trial of Emperors (Boss fight where the bosses have mini games and other thinking mechanics): Battlemage
+* Trial of the Sun (Puzzle Rooms): Wizard, Cuck
 
 The hybrid classes can choose between two.
 
