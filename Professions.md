@@ -40,3 +40,17 @@ Specializes in scaling unarmed damage, crit chance, accuracy, attack speed. Spec
 ### Mystic Knight
 
 Specializes in scaling elemental damage from melee skills. Specializes in scaling Magic Resistances. Specializes in scaling imbuement skills.
+
+## Elementalist
+
+### Fire Elementalist
+
+Specializes in fire and poison spells.
+
+### Lightning Elementalist
+
+Specializes in lightning and ice spells.
+
+### Elemental Conjurer
+
+Specializes in summoning and maintaining elemental minions.
