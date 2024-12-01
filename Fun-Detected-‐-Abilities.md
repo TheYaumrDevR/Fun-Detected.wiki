@@ -27,5 +27,5 @@ Punch your enemy with your fist. The attack becomes stronger the more strength y
 
 ***
 
-* + 50% to physical melee damage increase per 50 strength above 100 strength
-* + 20% to attack speed increase per 50 agility above 100 agility
+* +50% to physical melee damage increase per 50 strength above 100 strength
+* +20% to attack speed increase per 50 agility above 100 agility
