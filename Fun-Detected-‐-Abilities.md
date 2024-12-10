@@ -29,3 +29,19 @@ Punch your enemy with your fist. The attack becomes stronger the more strength y
 
 * +50% to physical melee damage increase per 50 strength above 100 strength
 * +20% to attack speed increase per 50 agility above 100 agility
+
+# Veteran's Fist (Red)
+
+* Cost: 7-12 Mana
+* Attack Speed: 85% of character
+* Damage: 211 - 565% of character
+* Required Weapons: None
+
+***
+
+A punching technique which exponentially increases in power the more battle experience the user has.
+
+***
+
+* +(1.08^character level)% to minimum damage
+* +(1.09^character level)% to maximum damage
