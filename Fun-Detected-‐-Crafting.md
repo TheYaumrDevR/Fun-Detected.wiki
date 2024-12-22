@@ -82,7 +82,30 @@ Can roll everything
 * This is a wand with slots where you can add Enchanting Essences into its slots. 
 * Has 6 essence slots.
 * Enchants the item with n to 6 random modifiers. n corresponds on the amount of slots filled.
-* Socketed essences increase the weighting of a modifier to roll on that affix slot.
+* Socketed essences increase the weighting of a modifier to roll on that affix slot. Depending on the modifier tag.
+
+### Enhancing Enchanting Focus
+* This is a wand with slots where you can add Enchanting Essences into its slots. 
+* Has 1 essence slot.
+* Enchants a white item with 1 random modifier turning it blue.
+* Enchants a blue item with 1 modifier to add a 2nd random modifier.
+* Socketed essences increase the weighting of a modifier to roll on that affix slot. Depending on the modifier tag.
+
+### Exceptionally Enhancing Enchanting Focus
+* This is a wand with slots where you can add Enchanting Essences into its slots. 
+* Has 1 essence slot.
+* Enchants a blue item with 2 modifiers to add a 3rd random modifier.
+* Enchants a yellow item with less than six modifiers to add an additional random modifier.
+* Socketed essences increase the weighting of a modifier to roll on that affix slot. Depending on the modifier tag.
+
+### Partial Disenchanting Focus
+* This is a wand with slots where you can add Enchanting Essences into its slots. 
+* Has 1 essence slot.
+* Removes a random affix from a blue or yellow item.
+* Socketed essences increase the weighting of an affix to be removed based on its tag and the essence's tag.
+
+### Full Disenchanting Focus
+* This is a wand which turns a blue or yellow item white.
 
 Fire Essence: Put into an Enchanting Focus slot. Increases the weighting of fire modifiers to be applied for the corresponding affix slot upon enchanting by 10.
 
