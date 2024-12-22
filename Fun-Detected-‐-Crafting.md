@@ -107,7 +107,8 @@ Can roll everything
 ### Full Disenchanting Focus
 * This is a wand which turns a blue or yellow item white.
 
-### Divine Orb
+### Readjusting Enchanting Focus
+* Rerolls the values of the current affixes of the item based on their value ranges.
 
 ### Meta Crafting
 
