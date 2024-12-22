@@ -107,6 +107,10 @@ Can roll everything
 ### Full Disenchanting Focus
 * This is a wand which turns a blue or yellow item white.
 
+### Divine Orb
+
+### Meta Crafting
+
 Fire Essence: Put into an Enchanting Focus slot. Increases the weighting of fire modifiers to be applied for the corresponding affix slot upon enchanting by 10.
 
 Protection Essence: Put into an Enchanting Focus slot. Increases the weighting of defense modifiers to be applied for the corresponding affix slot upon enchanting by 10.
