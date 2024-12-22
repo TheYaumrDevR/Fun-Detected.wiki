@@ -108,9 +108,16 @@ Can roll everything
 * This is a wand which turns a blue or yellow item white.
 
 ### Readjusting Enchanting Focus
+* This is a wand
 * Rerolls the values of the current affixes of the item based on their value ranges.
 
-### Meta Crafting
+### Primary Enchanting Blocker
+* This is a lense.
+* When applied to an item it causes the next craft which adds, removes or replaces or rerolls affixes to not change prefixes.
+
+### Secondary Enchanting Blocker
+* This is a lense.
+* When applied to an item it causes the next craft which adds, removes or replaces or rerolls affixes to not change suffixes.
 
 Fire Essence: Put into an Enchanting Focus slot. Increases the weighting of fire modifiers to be applied for the corresponding affix slot upon enchanting by 10.
 
