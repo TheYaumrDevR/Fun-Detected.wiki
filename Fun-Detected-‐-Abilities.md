@@ -45,3 +45,87 @@ A punching technique which exponentially increases in power the more battle expe
 
 * +(1.08^character level)% to minimum damage
 * +(1.09^character level)% to maximum damage
+
+# Lightning Amplification (Green)
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Cooldown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain 15% (+0.3% per level) more lightning damage for spells while the buff is active
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
+
+# Fire Amplification (Red)
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Cooldown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain 15% (+0.3% per level) more fire damage for spells while the buff is active
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
+
+# Ice Amplification (Blue)
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Cooldown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain 15% (+0.3% per level) more ice damage for spells while the buff is active
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
+
+# Lightning Imbuement (Green)
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Cooldown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain +2 (16) to 37 (248) additional lightning damage with attacks
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
+
+# Fire Imbuement (Red)
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Cooldown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain +2 (16) to 37 (248) additional fire damage with attacks
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
+
+# Ice Imbuement (Blue)
+
+* Cost: 25% focus
+* Cast Time: Instant
+* Cooldown: 1.2 sec
+* Required Weapons: None
+
+* Activates / Deactivates a permanent buff on use
+* Gain +2 (16) to 37 (248) additional ice damage with attacks
+* Allies within range gain the same buff
+* The buff reserves focus
+
+* Quality Effect: +2% per quality increased are of effect
