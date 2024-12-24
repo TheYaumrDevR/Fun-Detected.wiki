@@ -146,6 +146,6 @@ Puts you on fire which cause you to take damage over time. The heat of the fire 
 * Enemies take 70% of your maximum life as fire damage per second
 * You take 90% of your maximum life as fire damage per second
 * Your spells deal 20% more damage (+ 1% more per level)
-* Radius is 26 units around the caster (increases per gem level)
+* Radius is 26 units around the caster (increases per spell level)
 
 * Quality Effect: adds more radius
