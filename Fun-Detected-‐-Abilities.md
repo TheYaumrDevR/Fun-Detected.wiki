@@ -133,8 +133,7 @@ A punching technique which exponentially increases in power the more battle expe
 # Radiating Immolation (Blue)
 
 * Cost: 0 Mana
-* Attack Speed multiplier to weapon: -
-* Damage multiplier to weapon: -
+* Cast Time: 0 seconds
 * Required Weapons: any
 
 ***
@@ -149,3 +148,25 @@ Puts you on fire which cause you to take damage over time. The heat of the fire 
 * Radius is 26 units around the caster (increases per spell level)
 
 * Quality Effect: adds more radius
+
+# Blade Cyclone (Blue)
+
+* Cost: 6-16 Mana
+* Cast Time: 0.5 seconds
+* Critical Strike Chance: 6%
+* Required Weapons: Any
+
+***
+
+Conjures blades which spin in a circle around you, dealing damage to enemies within their radius. The spell can be cast again while it is active to refresh the duration and increase the number of spinning blades which increase the damage and damage hit rate.
+
+***
+
+* Deals (3-140) to (5-211) Physical Damage
+* Base duration is 4 seconds
+* +(0 to 4) units to radius
+* 35% increased Hit Rate for each blade
+* 35% more Damage for each blade
+* Can have up to 10 stacks
+
+* Quality Effect: +(0.25-5)% increased Hit Rate for each blade
