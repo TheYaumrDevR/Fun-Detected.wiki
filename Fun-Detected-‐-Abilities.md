@@ -129,3 +129,23 @@ A punching technique which exponentially increases in power the more battle expe
 * The buff reserves focus
 
 * Quality Effect: +2% per quality increased are of effect
+
+# Radiating Immolation (Blue)
+
+* Cost: 0 Mana
+* Attack Speed multiplier to weapon: -
+* Damage multiplier to weapon: -
+* Required Weapons: any
+
+***
+
+Puts you on fire which cause you to take damage over time. The heat of the fire radiates in a circle around you, damaging enemies around you with fire damage over time. The spell deactivates when you reach 1 HP.
+
+***
+
+* Enemies take 70% of your maximum life as fire damage per second
+* You take 90% of your maximum life as fire damage per second
+* Your spells deal 20% more damage (+ 1% more per level)
+* Radius is 26 units around the caster (increases per gem level)
+
+* Quality Effect: adds more radius
