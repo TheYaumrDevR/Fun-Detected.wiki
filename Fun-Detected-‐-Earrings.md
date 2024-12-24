@@ -1,0 +1,1 @@
+Earrings are an item class which do not provide any combat stats. Instead they can roll various different modifiers for item drop rates.
