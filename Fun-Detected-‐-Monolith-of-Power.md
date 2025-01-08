@@ -46,3 +46,15 @@ Each class receives a unique tablet at the start of the game specific for that c
 ## Enchantments
 
 Tablets can drop with enchantments, such as "Increased chance of rolling strength attribute passive skills.", etc. which take into effect when the tablet's passive skills are generated.
+
+# List of Passives
+
+## Modus Operandi
+
+A Modus Operandi alters how something functions. Unlike other passive types which add, remove or scale values.
+
+### Magic OVerload
+* Your maximum Life is 1
+* All damage is taken from Mana instead of Life
+* You are immune to Magic damage
+
