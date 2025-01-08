@@ -53,8 +53,37 @@ Tablets can drop with enchantments, such as "Increased chance of rolling strengt
 
 A Modus Operandi alters how something functions. Unlike other passive types which add, remove or scale values.
 
-### Magic OVerload
+### Magic Overload
 * Your maximum Life is 1
-* All damage is taken from Mana instead of Life
+* All damage subtracts Mana instead of Life
+* Damage subtracts Life, if Mana is 0
 * You are immune to Magic damage
 
+### Eye of the Storm
+* Evading does not generate Windshield
+* Life Regeneration and Life Leech applies to Windshield at half of its values
+* Life Regeneration and Life Leech applies to Life at half of its values
+* You are immune to Ground Effects
+
+### One Button Build
+* Only the first Ability inserted in your Chest Armour can be used manually
+* The effects of that Ability and its alterating Techniques are doubled
+
+### Autobomber
+* You cannot use Abilities manually
+* Use a random usable Ability every 6 seconds while moving
+* The retrigger time is reduced by 1 second for every usable Ability, down to a minimum of 1 second
+* If the chosen Ability is on cooldown, the use is skipped
+* The effects of all usable Abilities and its alterating Techniques are doubled
+
+### Magic Guard
+* 80% of damage removes Mana instead of Life
+* 100% of damage removes Life, if Mana is 0
+
+### Artillery
+* Deal less damage at close ranges
+* Deal more damage at far ranges
+
+### Shotgun
+* Deal less damage at far ranges
+* Deal more damage at close ranges
