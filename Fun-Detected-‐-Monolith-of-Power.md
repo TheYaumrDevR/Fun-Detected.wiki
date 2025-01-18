@@ -81,9 +81,13 @@ A Modus Operandi alters how something functions. Unlike other passive types whic
 * 100% of damage removes Life, if Mana is 0
 
 ### Artillery
-* Deal less damage with projectiles at close ranges
-* Deal more damage with projectiles at far ranges
+* You deal less damage with projectiles at close ranges
+* You deal more damage with projectiles at far ranges
 
 ### Shotgun
-* Deal less damage with projectiles at far ranges
-* Deal more damage with projectiles at close ranges
+* You deal less damage with projectiles at far ranges
+* You deal more damage with projectiles at close ranges
+
+### One Strike Man
+* You can only hit one enemy with Strikes and any effects they generate
+* Your Strikes deal 100% more damage
