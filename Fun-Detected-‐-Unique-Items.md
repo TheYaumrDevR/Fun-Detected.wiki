@@ -116,3 +116,36 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * +20% to damage increase for attacks
 * +20% to damage increase for spells
 * +100% increase to mana cost of skills
+
+***
+
+### Exorcist's Blade
+**Bronze Longsword**
+* + to Fire Damage of weapon
+* + to increased Critical Strike Chance with fire melee attacks
+* Cursed enemies hit by this weapon have -33% to fire resistance against the hit
+
+"This is the weakest of the trio of longswords which were forged to smite the forces of darkness."
+
+***
+
+### Blade of the Divine King
+**Steel Longsword**
+* + to Fire Damage of weapon
+* + to increased Critical Strike Chance with fire melee attacks
+* 50% of physical damage caused by skills used by this weapon is converted to fire damage
+* Cursed enemies hit by this weapon have -33% to fire resistance against the hit
+
+"One of the three holy longswords created to overcome darkness."
+
+***
+
+### Holy Blade of Heaven
+**Exceptional Steel Longsword**
+* + to Fire Damage of weapon
+* + to increased Critical Strike Chance with fire melee attacks
+* 50% of physical damage caused by skills used by this weapon is converted to fire damage
+* You can apply one less curse per enemy
+* Enemies hit by this weapon have -33% to fire resistance against the hit per curse affecting them
+
+"The ultimate longsword imbued with the divine power of heaven itself created to smite darkness with unrelenting might."
