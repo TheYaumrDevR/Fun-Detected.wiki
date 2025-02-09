@@ -149,3 +149,14 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * Enemies hit by this weapon have -33% to fire resistance against the hit per curse affecting them
 
 "The ultimate longsword imbued with the divine power of heaven itself created to smite darkness with unrelenting might."
+
+***
+
+### Name TBD
+**Fluorite Amulet**
+* +60 to Maximum Life, if character level is divisible by 2
+* +5% to Maximum Life Increase, if character level is divisible by 5
+* +8% to Maximum Mana Increase, if character level is divisible by 10
+* +5% to Focus Reservation Decrease of all Skills, if character level is divisible by 25
+* Critical Strikes against you are unlucky, if character level is divisible by 50
+* Grants [Random Focus Reservation Skill] with 0 Focus Cost, if character level is 100
