@@ -152,7 +152,7 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 
 ***
 
-### Name TBD
+### Aenigma Numerorum
 **Fluorite Amulet**
 * +60 to Maximum Life, if character level is divisible by 2
 * +5% to Maximum Life Increase, if character level is divisible by 5
@@ -160,3 +160,5 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * +5% to Focus Reservation Decrease of all Skills, if character level is divisible by 25
 * Critical Strikes against you are unlucky, if character level is divisible by 50
 * Grants [Random Focus Reservation Skill] with 0 Focus Cost, if character level is 100
+
+"The enchanter who created this amulet put a spell on it so that it only unlocks its effects when the wearer is smart enough to figure out a riddle of numbers."
