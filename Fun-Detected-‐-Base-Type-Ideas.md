@@ -7,6 +7,7 @@
 * Ruby Amulet (Fire Res)
 * Sapphire Amulet (Ice Res)
 * Emerald Amulet (Lightning Res)
+* Fluorite Amulet (+5% to decrease in Focus Reservation of Skills)
 
 ## Rings
 
@@ -24,3 +25,4 @@
 * Bone Belt (Inc. undead minion damage)
 * War Belt (Inc. Physical Damage)
 * Flask Belt (+5% to quality of flasks)
+* Condensing Belt (+10% to +15% to Flask Effect Increase)
