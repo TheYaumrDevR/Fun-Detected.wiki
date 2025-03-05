@@ -9,7 +9,26 @@
 5. Make enemies drop HP and MP potions
 6. Remove healing well from town / spawn it at random
 7. Make enemies drop diamond bands, unique diamond band, amulet base type for melee phys dam
-8. Add player death animation and stop player from moving when they die. Add respawn button for dead players with a timer. Make the ghost of the player be built together with sprite pieces (ghost base, mouth base, nose base, eyes base, hair base).
+8. Add player equipment UI
+9. Add player stat UI
+10. Add player death animation and stop player from moving when they die. Add respawn button for dead players with a timer. Make the ghost of the player be built together with sprite pieces (ghost base, mouth base, nose base, eyes base, hair base).
+
+# v. 0.2 alpha
+1. Add title screen with New Game, Load Game, Quit
+2. Change Character Creator to show the player sprite and normal class selection buttons next to it
+1.   1. When selecting a character class, make the base stats show in a panel next to the buttons
+1.   2. Make the background of the character selector a normal map with tiles
+3. Add continious jumping and continious falling into the game
+4. Add walk on ground sound based on the ground walked on
+5. Make save and load game possible
+6. Add moving clouds to background of map
+1.   1. Add moving clouds background to character creator
+7. Add more decorative foliage to map
+8. Make map generator use model synthesis
+9. Add more chunk types to hill map
+10. Add a new enemy type (moving fly swarm)
+11. Add new maps
+12. Add first BGM
 
 # later
 
