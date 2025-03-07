@@ -29,6 +29,7 @@
 10. Add a new enemy type (moving fly swarm)
 11. Add new maps
 12. Add first BGM
+13. Add health bar to enemies
 
 # later
 
