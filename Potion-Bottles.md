@@ -12,6 +12,9 @@
 ## Belts
 
 * When equipping a belt the player can acquire additional potion bottle slots
+* Belts have an item slot implicit, which does the following
+  * Grants (0 to 1) HP potion slots, grants (0 to 1) MP potion slots, grants (0 to 5) Strengthening Potion slots. Grants a total of 5 potion slots.
+* Unequipping the currently equipped belt will end all potion effects.
 
 ## Health Potion Bottle
 
