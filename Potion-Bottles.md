@@ -9,6 +9,10 @@
   * Recovery Potion Bottle
   * Strengthening Potion Bottle
 
+## Belts
+
+* When equipping a belt the player can acquire additional potion bottle slots
+
 ## Health Potion Bottle
 
 * Recovers HP instantly
@@ -28,5 +32,6 @@
 ## Strengthening Potion Bottle
 
 * Gives a temporary buff to the player for a few seconds. 
-* Can roll up to 3 additional temporary buffs as implicits.
 * Somehow rare drop.
+* They also have a cooldown (x min) and a duration (x min) in addition to charges
+* They can be recharged through the payment of currency at vendors.
