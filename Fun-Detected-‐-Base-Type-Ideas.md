@@ -5,8 +5,8 @@
 * Gold Amulet (Inc. chance to find rarer items)
 * Bone Amulet (Inc. undead minion damage)
 * Ruby Amulet (Fire Res)
-* Sapphire Amulet (Ice Res)
-* Emerald Amulet (Lightning Res)
+* Sapphire Amulet (Lightning Res)
+* Chrysocolla Amulet (Ice Res)
 * Fluorite Amulet (+5% to decrease in Focus Reservation of Skills)
 
 ## Rings
@@ -14,6 +14,9 @@
 * Diamond Band (Inc. physical damage)
 * Gold Ring (Inc. chance to find rarer items)
 * Neodymium Ring (Inc. quantity of items found)
+* Ruby Ring (Fire Res)
+* Sapphire Ring (Lightning Res)
+* Chrysocolla Ring (Ice Res)
 
 ## Belts
 
