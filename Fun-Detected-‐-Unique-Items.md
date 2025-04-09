@@ -162,3 +162,13 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * Grants [Random Focus Reservation Skill] with 0 Focus Cost, if character level is 100
 
 "The enchanter who created this amulet put a spell on it so that it only unlocks its effects when the wearer is smart enough to figure out a riddle of numbers."
+
+***
+
+### Circle of Lightning
+**Sapphire Band**
+* +1 to all lightning attack skills
+* Add +(1-2) to +(10-12) lightning damage to attacks
+* Lightning attack skills cost (7 to 13)% less mana
+
+"There are rumors that this ring has sister rings it was created with which control different elements."
