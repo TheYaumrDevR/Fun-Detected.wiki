@@ -11,12 +11,15 @@
 
 ## Rings
 
-* Diamond Band (Inc. physical damage)
+* Diamond Band (Inc. physical damage with attacks)
 * Gold Ring (Inc. chance to find rarer items)
 * Neodymium Ring (Inc. quantity of items found)
 * Ruby Ring (Fire Res)
 * Sapphire Ring (Lightning Res)
 * Chrysocolla Ring (Ice Res)
+* Ruby Band (Inc. fire damage with attacks)
+* Sapphire Band (Inc. lightning damage with attacks)
+* Chrysocolla Band (Inc. ice damage with attacks)
 
 ## Belts
 
