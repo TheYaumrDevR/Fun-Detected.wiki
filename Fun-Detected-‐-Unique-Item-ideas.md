@@ -5,3 +5,4 @@
 * An axe which reduces attack and cast speed of enemies
 * A Helmet which gives the player 4 random Mighty Monster Affixes
 * A Weapons Belt which reduces strength requirements of weapons
+* Int / Agi Gloves: - to projectile range, + to atk speed, + to cast speed, + magic res, projectiles pass through walls
