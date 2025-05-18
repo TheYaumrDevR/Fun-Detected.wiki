@@ -30,6 +30,9 @@
 11. Add new maps
 12. Add first BGM
 13. Add health bar to enemies
+14. Improve map selection list
+  1. Make maps expire after 2 minutes (implement via ticker. Inform the GUI that it should update itself after a map expired)
+  2. Put map selection window into a template and put its logic into its own controller class
 
 # later
 
