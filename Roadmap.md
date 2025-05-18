@@ -1,11 +1,11 @@
 # v. 0.1 alpha
 1. Add trees to surround portal in town (/)
-2. Add healing well to town
+2. Add healing well to town (/)
 1.   1. Give hover effect to healing well
 1.   2. Add proximity logic to only heal when player is near
 1.   3. Give sound effect to healing well interact
-3. Add more maps of type hill with higher area levels (alvl 2, alvl3, etc.), make area levels scale mob levels
-4. Add a map portal UI where you can regenerate the map with a "new" button
+3. Add more maps of type hill with higher area levels (alvl 2, alvl3, etc.), make area levels scale mob levels (/)
+4. Add a map portal UI where you can regenerate the map with a "new" button (/)
 5. Make enemies drop HP and MP potions
 6. Remove healing well from town / spawn it at random
 7. Make enemies drop diamond bands, unique diamond band, amulet base type for melee phys dam
