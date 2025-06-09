@@ -30,5 +30,5 @@
 * Neodymium Belt (Inc. quantity of items found)
 * Bone Belt (Inc. undead minion damage)
 * War Belt (Inc. Physical Damage)
-* Flask Belt (+5% to quality of flasks)
-* Condensing Belt (+10% to +15% to Flask Effect Increase)
+* Flask Belt (+5% to quality of equipped potions)
+* Condensing Belt (+10% to +15% to effect increase of used Potions)
