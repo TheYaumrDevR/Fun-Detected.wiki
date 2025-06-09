@@ -182,4 +182,14 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * You cannot use utility potions
 * 2 to 4 leftmost equipped utility potion bottles have their effects applied constantly
 
-"This belt automatically injects equipped substances into the veins of its wielder, if their concentration falls low. Increasing the wielders abilities and senses. It was crafted by an alchemist who became addicted to his creations."
+"This belt automatically injects equipped substances into the veins of its wielder, if their concentration falls low. Increasing the wielder's abilities and senses. It was crafted by an alchemist who became addicted to his creations."
+
+***
+
+### Potion Mixer
+**Condensing Belt**
+* +25 to +35 to maximum mana
+* +15% to 20% to magic resistance
+* You cannot use your 4 rightmost equipped utility potions
+* Your 4 rightmost equipped utility potions add their affixes to the leftmost utility potion
+* Leftmost utility potion has +10-20% to effect increase and affix effect increase
