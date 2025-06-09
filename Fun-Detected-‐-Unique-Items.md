@@ -172,3 +172,12 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * Lightning attack skills cost (7 to 13)% less mana
 
 "There are rumors that this ring has sister rings it was created with which control different elements."
+
+***
+
+### Hyperinjector
+**Condensing Belt**
+* + 25 to 35 to maximum life
+* +10 to +17 to all base attributes
+* You cannot use utility potions
+* 2 to 4 leftmost equipped utility potion bottles have their effects applied constantly
