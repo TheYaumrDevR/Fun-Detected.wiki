@@ -32,3 +32,7 @@
 * War Belt (Inc. Physical Damage)
 * Flask Belt (+5% to quality of equipped potions)
 * Condensing Belt (+10% to +15% to effect increase of used Potions)
+
+## Bows
+
+* Hunter Bow (10% chance to maim on hit)
