@@ -186,7 +186,7 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 
 ***
 
-### Potion Mixer
+### Apothecary's Nexus
 **Condensing Belt**
 * +25 to +35 to maximum mana
 * +15% to 20% to magic resistance
