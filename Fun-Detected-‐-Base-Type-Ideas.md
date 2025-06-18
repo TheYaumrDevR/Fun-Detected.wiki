@@ -35,4 +35,4 @@
 
 ## Bows
 
-* Hunter Bow (10% chance to maim on hit)
+* Hunting Bow (10% chance to maim on hit)
