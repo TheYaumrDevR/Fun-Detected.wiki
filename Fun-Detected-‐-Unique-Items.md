@@ -193,3 +193,14 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * You cannot use your 4 rightmost equipped utility potions
 * Your 4 rightmost equipped utility potions add their affixes to the leftmost utility potion
 * Leftmost utility potion has +10-20% to effect increase and affix effect increase
+
+***
+
+### Stormcaller
+**Hunting Bow**
+* Weapon has no physical damage
+* Attacks with this weapon can only deal lightning damage
+* +(23 - 32) to +(458-531) Lightning Damage of weapon
+* 50% of physical damage is converted to lightning damage
+* You gain tailwind when you maim enemies with this weapon
+* Hits with this weapon have a (8 to 12)% chance to fire a lightning bolt to the next enemy which chains up to 4 times. The lightning bolt deals the same amount of lightning damage as the initial hit. Each chain deals 50% less damage.
