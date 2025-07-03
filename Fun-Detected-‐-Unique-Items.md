@@ -210,7 +210,7 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 ### Assassin's Dagger
 **Dagger**
 * You cannot apply Marks
-* + to physical damage of weapon
+* +to physical damage of weapon
 * +10% to Movement Speed
 * +1.5% to Critical Strike Chance with hits from this weapon
 * Hits with this weapon have 49% more Critical Damage
