@@ -204,3 +204,15 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * 50% of physical damage is converted to lightning damage
 * You gain tailwind when you maim enemies with this weapon
 * Hits with this weapon have a (8 to 12)% chance to fire a lightning bolt to the next enemy which chains up to 4 times. The lightning bolt deals the same amount of lightning damage as the initial hit. Each chain deals 50% less damage.
+
+***
+
+### Assassin's Dagger
+**Dagger**
+* You cannot apply Marks
+* + to physical damage of weapon
+* +10% to Movement Speed
+* +1.5% to Critical Strike Chance with hits from this weapon
+* Hits with this weapon have 49% more Critical Damage
+* Enemies killed by hits from this weapon grant an Assassin Charge
+* Culling Strikes
