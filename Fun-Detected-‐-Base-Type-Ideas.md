@@ -36,3 +36,13 @@
 ## Bows
 
 * Hunting Bow (10% chance to maim on hit)
+
+## Quivers
+
+* Wood Arrow Quiver: +3% to damage with arrows increase
+* Bronze Arrow Quiver: +6% to damage with arrows increase
+* Iron Arrow Quiver: +9% to damage with arrows increase
+* Steel Arrow Quiver: +12% to damage with arrows increase
+* Reinforced Steel Arrow Quiver: +15% to damage with arrows increase
+* Carbon Arrow Quiver: +8% to damage with arrows increase, +10% to arrow range increase
+* Heave Steel Arrow Quiver: +20% to damage with arrows increase, -15% to arrow range increase
