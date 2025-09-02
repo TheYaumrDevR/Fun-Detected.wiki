@@ -32,10 +32,6 @@ Pierces enemies in its path with a melee weapon, hitting up to six. Carries out 
 
 A spell wich slashes an enemy with an invisible blade. Deals physical damage.
 
-***
-
-Pierces enemies in its path with a melee weapon, hitting up to six. Carries out a stabbing motion.
-
 # Mighty Fist (Red)
 
 * Cost: 7-12 Mana
