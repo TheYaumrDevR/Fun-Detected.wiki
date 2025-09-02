@@ -14,6 +14,15 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 * 25% Reduced enemy stun threshold
 * 18-41% chance to deal double damage
 
+# Piercing Strike (Red)
+
+* Str / Dex requirement
+* Required Weapons: Swords, Stabbing Swords, Daggers
+
+***
+
+Pierces enemies in its path, hitting up to six. Carries out a stabbing motion.
+
 # Mighty Fist (Red)
 
 * Cost: 7-12 Mana
