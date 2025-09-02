@@ -23,6 +23,19 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 
 Pierces enemies in its path with a melee weapon, hitting up to six. Carries out a stabbing motion.
 
+# Magic Slash (Blue)
+
+* Int requirement
+* Required Weapons: Wands, Wizard Staves, Spell Daggers
+
+***
+
+A spell wich slashes an enemy with an invisible blade. Deals physical damage.
+
+***
+
+Pierces enemies in its path with a melee weapon, hitting up to six. Carries out a stabbing motion.
+
 # Mighty Fist (Red)
 
 * Cost: 7-12 Mana
