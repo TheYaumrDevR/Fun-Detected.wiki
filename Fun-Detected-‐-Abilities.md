@@ -21,7 +21,7 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 
 ***
 
-Pierces enemies in its path, hitting up to six. Carries out a stabbing motion.
+Pierces enemies in its path with a melee weapon, hitting up to six. Carries out a stabbing motion.
 
 # Mighty Fist (Red)
 
