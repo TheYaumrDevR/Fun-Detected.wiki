@@ -91,3 +91,9 @@ A Modus Operandi alters how something functions. Unlike other passive types whic
 ### One Strike Man
 * You can only hit one enemy with Strikes and any effects they generate
 * Your Strikes deal 100% more damage
+
+### Proactive Enhancements (also exists as ability support)
+* Reservation Skills cannot be toggled
+* Reservation Skills grant a buff lasting 5 seeconds
+* Reservation skills have a 2 second cooldown
+* Reservation skills have +50% to power increase
