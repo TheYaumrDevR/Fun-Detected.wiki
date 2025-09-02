@@ -71,6 +71,7 @@ A punching technique which exponentially increases in power the more battle expe
 * Cooldown: 1.2 sec
 * Required Weapons: None
 
+
 * Activates / Deactivates a permanent buff on use
 * Adds 90-1026 (according to level) to global armor
 * Adds (40-49)% (according ot level) to global armor multiplier
