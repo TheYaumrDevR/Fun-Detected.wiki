@@ -11,7 +11,7 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 
 ***
 
-* 25% Reduced enemy stun threshold
+* +25% to Reduced enemy stun threshold
 * 18-41% chance to deal double damage
 
 # Piercing Strike (Red)
@@ -22,6 +22,19 @@ Use your weapon to strike like Gigachad would. Dealing a lot of damage and havin
 ***
 
 Pierces enemies in its path with a melee weapon, hitting up to six. Carries out a stabbing motion.
+
+# Double Shot (Green)
+
+* Agi Requirement
+* Required Weapons: Bows
+
+***
+
+Fires two arrows from your bow which can maim enemies on hit. The arrows share their critical strike roll. Each of them applies on hit effects.
+
+***
+
+* +25% to chance to maim enemies on hit.
 
 # Magic Slash (Blue)
 
