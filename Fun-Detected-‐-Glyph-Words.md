@@ -5,7 +5,9 @@ They are constructed by putting typed glyphs (which are special variants of the 
 # Blood Power
 3 Rune Glyph Word for: Swords, Axes, Maces
 
-Unique Effect: Life Leech caused by this weapon cannot be prevented.
+## Unique Effects 
+
+* Life Leech caused by this weapon cannot be prevented.
 
 # Hemotoxin
 [tbd length] Glyph Word for: Bows, Swords, Stabbing Swords, Daggers, Spell Daggers
