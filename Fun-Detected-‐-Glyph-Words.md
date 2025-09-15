@@ -10,8 +10,7 @@ Unique Effect: Life Leech caused by this weapon cannot be prevented.
 # Hemotoxin
 [tbd length] Glyph Word for: Bows, Swords, Stabbing Swords, Daggers, Spell Daggers
 
-Unique Effects
---------------
+## Unique Effects
 
 * Hits by this weapon which deal physical damage can poison
 * Poisons inflicted by hits from this weapon are converted to bleeds
