@@ -46,3 +46,4 @@
 * Reinforced Steel Arrow Quiver: +15% to damage with arrows increase
 * Carbon Arrow Quiver: +8% to damage with arrows increase, +10% to arrow range increase
 * Heavy Steel Arrow Quiver: +20% to damage with arrows increase, -15% to arrow range increase
+* Poison Arrow Quiver: +8% to 10% to chance to poison with bow attacks
