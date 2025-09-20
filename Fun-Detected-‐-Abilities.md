@@ -1,3 +1,31 @@
+# Grenades
+
+Grenades are skills which throw a projectile which detonates after a few seconds and bounces when hitting terrain.
+
+## Shrapnel Grenade
+
+A grenade which releases shrapnel when it detonates. Deals physical damage which can cause bleeding.
+
+## Flashbang
+
+A grenade which can stun enemies when it detonates.
+
+## Fog Candle
+
+A grenade which releases a smoke cloud when it detonates. The smoke cloud blinds enemies inside of it, reducing their accuracy.
+
+## Poison Grenade
+
+Releases a poison cloud when it detonates. The poison cloud can poison enemies inside of it.
+
+## Dragon's Breath
+
+Releases a cloud which ignites when hit by fire or when an ignited enemy walks into it, dealing fire damage. The grenade immediately detonates in a fiery explosion when it hits an ignited enemy or another source of fire.
+
+## Witchhunter's Grenade
+
+Releases a cloud which prevents spell casting when it detonates.
+
 # Giga Strike (Red)
 
 * Cost: 7-12 Mana
