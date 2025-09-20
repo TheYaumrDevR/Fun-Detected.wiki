@@ -27,6 +27,10 @@ Releases a cloud which ignites when hit by fire or when an ignited enemy walks i
 
 Releases a cloud which prevents spell casting when it detonates.
 
+## Pestilence Grenade
+
+Releases a cloud which prevents healing when it detonates.
+
 # Giga Strike (Red)
 
 * Cost: 7-12 Mana
