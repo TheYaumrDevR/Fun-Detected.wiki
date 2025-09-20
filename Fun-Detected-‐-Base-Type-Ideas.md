@@ -47,3 +47,14 @@
 * Carbon Arrow Quiver: +8% to damage with arrows increase, +10% to arrow range increase
 * Heavy Steel Arrow Quiver: +20% to damage with arrows increase, -15% to arrow range increase
 * Poison Arrow Quiver: +8% to 10% to chance to poison with bow attacks
+
+## Grenade Pouches
+
+## Weapon Oils
+
+These are potions which grant buffs which grant extra effects when a sword, dagger, axe or bow deal physical damage.
+
+* Hemotoxic Weapon Oil: Affected weapons can poison enemies. The poison is converted to a bleed.
+* Neurotoxic Weapon Oil: Affected weapons can poison enemies with a poison that stuns enemies while it is in effect and deals poison damage over time.
+* Mind Poisoning Weapon Oil: Affected weapons can poison enemies with a poison that reduces cast speed.
+* Beast Weapon Oil: Affected weapons deal extra physical damage against beast type enemies.
