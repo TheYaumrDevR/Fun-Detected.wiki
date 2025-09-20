@@ -1,7 +1,7 @@
 # Grenades
 
 Grenades are skills which throw a projectile which detonates after a few seconds and bounces when hitting terrain.
-Grenade Pouches are offhand items which enhance grenade skills.
+Grenade Pouches are offhand items which enhance grenade abilities.
 
 ## Shrapnel Grenade
 
