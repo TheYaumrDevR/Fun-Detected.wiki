@@ -35,6 +35,18 @@ Specializes in scaling damage, crit chance and attack speed of strike skills wit
 
 Specializes in scaling unarmed damage, crit chance, accuracy, attack speed. Specializes in scaling damage, crit chance, accuracy, attack speed with war staves. Specializes in thorns / reflect damage against physical melee hits.
 
+## Cuck
+
+### Demolitionist
+
+Specializes in grenades, bombs and mines.
+
+### Assassin
+
+Specializes in critical strikes with attacks, damage with swords, daggers and bows, high evasion, reducing aggro of enemies, dealing extra damage when evading attacks, dealing extra damage to non aggroed enemies and weapon oils.
+
+Has a passive which gives it an extra slot for weapon oils.
+
 ## Battlemage
 
 ### Mystic Knight
