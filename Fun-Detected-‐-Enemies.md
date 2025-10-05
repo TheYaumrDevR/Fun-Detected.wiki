@@ -14,3 +14,7 @@
 ## Lvl 5
 
 * Animated Fungus Larva: A walking, 2 legged mushroom, uses heavy strike
+
+## Level tbd
+
+* Fogbie: A zombie like creature hiding in fog. Walks. Summons fog which increases its evasion. Uses swipe attacks.
