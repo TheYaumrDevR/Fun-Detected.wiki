@@ -48,3 +48,9 @@ Remarks: This is a rare (tier 2) drop only item.
 
 
 * Quality: Modified spell skills deal (0.5 - 10)% increased Melee Damage
+
+# Cluster Grenades (Green)
+
+* Modifies grenade skills.
+* Modified grenade skills throw 2 to 4 additional grenades.
+* Modified grenade skills deals x% less dam.
