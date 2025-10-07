@@ -17,4 +17,6 @@
 
 ## Level tbd
 
+* Wolf: Walks. Uses bite attack. High evasion.
 * Fogbie: A zombie like creature hiding in fog. Walks. Summons fog which increases its evasion. Uses swipe attacks.
+* Enraged Forest Guardian: Walks. Uses Claw swipes. Can summon thorn vines from the ground. Can teleport. Can summon wolfs.
