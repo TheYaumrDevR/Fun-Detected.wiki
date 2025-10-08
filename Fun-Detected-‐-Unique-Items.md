@@ -216,3 +216,13 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 * Hits with this weapon have 49% more Critical Damage
 * Enemies killed by hits from this weapon grant an Assassin Charge
 * Culling Strikes
+
+***
+
+### Enchanted Work Gloves
+**Low Lvl(10 or below) Str Gloves**
+* +x to y physical damage to attacks
+
+"An enchanter practiced his craft by buying a massive amount of cheap Work Gloves and enchanting them. He sold the best ones to interested adventurers."
+
+* Further Information: The roll has a high range. The highest rollable value is higher than the equivalent affix on non unique items.
