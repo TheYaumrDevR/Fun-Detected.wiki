@@ -1,6 +1,7 @@
 ## Lvl 2
 
 * Bloated Horsefly Larva: Can move, low hp, low evasion, low armor, has bite attack with cooldown
+* Bloated Horsefly Larva (Transforming): Same as Bloated Horsefly Larva. But transforms into Bloated Forsefly Swarm when killed.
 
 ## Lvl 3
 
@@ -8,10 +9,14 @@
 
 ## Lvl 4
 
-* Bloated Horsefly Swarm
+* Bloated Horsefly Swarm: Floats in air. Moves. Not affected by gravity. Has a damage aura which deals ticking physical damage when inside it and can apply bleeding.
 * Armored Magiroach: Same as Magiroach, but more armor
 
 ## Lvl 5
+
+* Carcass: Does nothing. Releases Bloated Horselfy Larva and Bloated Horsefly Swarm when killed. Gives exp when killed.
+
+## Lvl 6
 
 * Animated Fungus Larva: A walking, 2 legged mushroom, uses heavy strike
 
