@@ -11,6 +11,7 @@
 
 ## Rings
 
+* Ironspike Band (+1 to minimum +4 to maximum of range of physical damage of attacks)
 * Diamond Band (Inc. physical damage with attacks)
 * Gold Ring (Inc. chance to find rarer items)
 * Neodymium Ring (Inc. quantity of items found)
