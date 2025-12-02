@@ -6,7 +6,7 @@
 * +5% to chance to block attack damage
 * Damages enemies who are damaged by the wearer's melee attacks by (5 to 10%) of the initial hit's damage
 
-"The ring absorbs excess energy of physical blows to increase the might of the wearer's strikes and decrease the might of the enemie's attacks."
+"Following magical inscription is seen on the ring: Let your strikes echo against the enemy."
 
 ***
 
