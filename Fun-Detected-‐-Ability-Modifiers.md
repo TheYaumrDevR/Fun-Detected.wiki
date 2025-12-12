@@ -1,3 +1,8 @@
+# Concentrated Casting (Blue)
+
+* Modifies spells cast by the player
+* Modified spells deal 10% more damage, if the player has not moved in the last 4 seconds
+
 # Mana Leech (Green)
 
 * Modifies attack skills that hit
