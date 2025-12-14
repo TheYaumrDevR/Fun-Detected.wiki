@@ -1,3 +1,9 @@
+# Maximum Melee (Green)
+
+* Modifies melee attacks
+* Modified melee attacks deal 25-39% more damage, if the enemy's center is within 10 units away of the player's center or if their hitboxes are overlapping. This value gradually goes down to 0%, if the enemy's center is more than 20 units away from the player's center. Distances between centers are calculated using Bresenham lines.
+* Quality: +1% chance per quality to grant a stack of Martial Frenzy when the modifier deals extra damage.
+
 # Concentrated Casting (Blue)
 
 * Modifies spells cast by the player
