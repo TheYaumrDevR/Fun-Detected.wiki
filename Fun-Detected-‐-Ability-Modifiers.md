@@ -1,7 +1,7 @@
 # Concentrated Casting (Blue)
 
 * Modifies spells cast by the player
-* Modified spells deal 10% more damage, if the player has not moved in the last 4 seconds
+* Modified spells deal 25-39% more damage, if the player has not moved in the last 4 seconds
 * Quality: modified spells cost 10% less mana, if the player has not moved in the last 4 seconds
 
 # Mana Leech (Green)
