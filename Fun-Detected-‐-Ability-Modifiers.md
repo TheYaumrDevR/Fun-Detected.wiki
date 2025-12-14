@@ -1,3 +1,11 @@
+# Savagery (Red)
+
+* Modifies skills that deal damage.
+* Modified skills deal 25-39% more physical damage
+* Modified skills deal no elemental damage
+* Modified skills deal no magic damage
+* Quality: Hits from modified skills have +1% chance per quality to ignore enemy physical damage reduction.
+
 # Maximum Melee (Green)
 
 * Modifies melee attacks
