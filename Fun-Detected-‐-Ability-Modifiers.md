@@ -1,3 +1,9 @@
+# Backstab (Green)
+
+* Modifies melee skills that deal damage.
+* Modified skills deal 25-39% more damage to enemies from behind or to blinded enemies.
+* Quality: Modified skills have +1% to critical strike chance per quality when dealing damage to enemies from behind or to blinded enemies.
+
 # Savagery (Red)
 
 * Modifies skills that deal damage.
