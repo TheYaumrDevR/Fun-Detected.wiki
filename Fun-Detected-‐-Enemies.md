@@ -1,5 +1,6 @@
 ## Lvl 2
 
+* Animated Tumbling Plant: Rolls around. Has the ability tumble: A 4 second channel. It can move around while active. When active, it will hit the player with physical damage. When it collides with the player the hit cancels the channel. Can stun the player. Has a higher chance of stunning the player.
 * Bloated Horsefly Larva: Can move, low hp, low evasion, low armor, has bite attack with cooldown
 * Bloated Horsefly Larva (Transforming): Same as Bloated Horsefly Larva. But transforms into Bloated Forsefly Swarm when killed.
 
