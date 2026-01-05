@@ -1,3 +1,11 @@
+# Double Cast (Blue)
+
+* Modified spells.
+* Modified spells are cast twice.
+* Modified spells have 40-54% more cast speeed.
+
+* Quality: Modified spells have a +0.1%% chance to be cast thrice per quality.
+
 # Backstab (Green)
 
 * Modifies melee skills that deal damage.
