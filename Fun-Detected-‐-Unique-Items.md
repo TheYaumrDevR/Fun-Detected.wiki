@@ -238,3 +238,17 @@ Item acquisition: Vendor 5 T0 Uniques, to have a 10% chance to acquire this item
 "An enchanter practiced his craft by buying a massive amount of cheap Work Gloves and enchanting them. He sold the best ones to interested adventurers."
 
 * Further Information: The roll has a high range. The highest rollable value is higher than the equivalent affix on non unique items.
+
+***
+
+### Soul Anchor
+
+**Exceptional Steel Cutlass**
+
+* +(16—21) to +(32—38) to weapon's physical damage
+* +(110—134)% to weapon's physical damage increase
+* +(216—325) to weapon's accuracy rating
+* +(20—22)% to weapon's attack speed increase
+* Hits from this weapon have a +25% chance to slow enemies
+
+"There was once a famous pirate who is said to have owned a cutlass which could anchor enemies' souls with shadow magic."
