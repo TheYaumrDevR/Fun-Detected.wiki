@@ -131,8 +131,6 @@ Gaining crafting passives is done by applying certain type of crafting currency.
 
 ## Neural Links
 
-Neural Links can be put on armor and weapons and also removed. They have 1 to 6 slots. With 0 to 6 slots linked. Each slot has one of four colors: Red, Blue, Green, White. Neural Links are random drops and cannot be changed, except with the Corrupting Consumable. The Corrupting Consumable can turn 0 to 6 slots white, randomly change colors or randomly change links. After that the Neural Link becomes corrupted and can no longer be changed. 
+Neural Links can be put on armor and weapons and also removed. They have 1 to 6 slots. With 0 to 6 slots linked. Each slot has one of four colors: Red, Blue, Green, White. Their default socket color is white when dropped. Neural Links can have their socket colors randomly changed to non white colors with a respective consumable. 
 
-Players can socket War Memories (Skill Gems) or War Memory Mutators (Support Gems) into them.
-
-Weapons and Armor have a stat called "number of usable off color Neural Link sockets". It goes from 0 to 6. Each weapon and armor basetype has "primary neural link color(s)". E.g. "red", "green", "blue", "red/green", etc. Only Neural Links with those primary colors can be put onto the Weapon or Armor. Every other color is considered an "off color". They can only be put onto the item, if the item has at least the same "amount of usable off color" stat. The amount of usable off colors for an item can be increased with a consumable.
+Players can socket War Memories (Skill Gems) or War Memory Mutators (Support Gems) into them. If a War Memory Mutator is socketed into a Neural Link socket of the same color it loses its stat requirement.
