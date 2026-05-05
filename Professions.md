@@ -66,3 +66,11 @@ Specializes in lightning and ice spells.
 ### Elemental Conjurer
 
 Specializes in summoning and maintaining elemental minions.
+
+## Dark Wizard
+
+### Necromancer
+
+Summoning: Skills that summon and command undead minions.
+Death Magic: Spells like "Detonate Corpse" which manipulate corpses, minions and life and death
+Diseases: Diseases are debuffs which spread to nerby enemies. They can only be applied a fixed number of times onto an enemy until the enemy gains immunity to that disease.
